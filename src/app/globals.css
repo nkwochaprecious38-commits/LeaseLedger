@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink:#22281e; --forest:#021712; --sage:#e9eee7; --font-sans:'Hanken Grotesk Variable'; --font-serif:'Newsreader Variable'; }
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-ink font-sans antialiased; font-size:16px; line-height:24px; }
+h1,h2,h3,.font-display { font-family: var(--font-serif), ui-serif, Georgia, serif; font-weight:500; letter-spacing:-0.015em; }
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-page px-5 sm:px-8 lg:px-10; }
+  .h-display { @apply font-serif text-[44px] leading-[1.04] sm:text-[56px] lg:text-[64px]; }
+  .h-section { @apply font-serif text-[34px] leading-[1.08] sm:text-[44px] lg:text-[52px]; }
+  .h-card { @apply font-serif text-[28px] leading-[1.1] sm:text-[36px]; }
+  .eyebrow { @apply text-[15px] text-sage-500; }
+  .lead { @apply text-[17px] leading-[26px] text-[#4a5346]; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-[6px] px-4 py-[10px] text-[14px] font-medium transition-all duration-200; }
+  .btn-light { @apply btn bg-white text-forest-950 hover:bg-sage-100; }
+  .btn-dark { @apply btn bg-forest-950 text-white hover:bg-forest-700; }
+  .btn-lime { @apply btn bg-lime-cta text-forest-950 hover:brightness-95; }
+  .btn-ghost-dark { @apply btn border border-white/25 text-white hover:bg-white/10; }
+  .btn-ghost { @apply btn border border-sage-300 text-ink hover:bg-sage-100; }
+  .card { @apply rounded-card border border-sage-200 bg-white; }
+  .tag { @apply inline-block rounded-[4px] bg-lime-tag px-2 py-[3px] text-[12px] font-medium text-forest-950; }
+  .field { @apply w-full rounded-[8px] border border-sage-300 bg-white px-3 py-[10px] text-[15px] outline-none transition focus:border-forest-700 focus:ring-2 focus:ring-forest-700/20; }
+  .label { @apply mb-1 block text-[13px] font-medium text-ink; }
+}
+.hero-noise { background-image: radial-gradient(rgba(165,185,159,.14) 1px, transparent 1px); background-size: 14px 14px; mask-image: linear-gradient(120deg, transparent 35%, #000 100%); -webkit-mask-image: linear-gradient(120deg, transparent 35%, #000 100%); }
+.fade-up { animation: fadeUp .7s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes fadeUp { from { opacity:0; transform: translateY(14px);} to {opacity:1; transform:none;} }
+@keyframes floaty { 0%,100% { transform: translateY(0);} 50% { transform: translateY(-8px);} }
+.floaty { animation: floaty 6s ease-in-out infinite; }
+.no-scrollbar::-webkit-scrollbar { display:none; } .no-scrollbar { scrollbar-width:none; }
