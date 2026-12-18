@@ -169,3 +169,13 @@ drop policy if exists "ll_docs_storage_insert" on storage.objects;
 create policy "ll_docs_storage_insert" on storage.objects for insert with check (bucket_id = 'lease-documents' and (storage.foldername(name))[1] = auth.uid()::text);
 drop policy if exists "ll_docs_storage_delete" on storage.objects;
 create policy "ll_docs_storage_delete" on storage.objects for delete using (bucket_id = 'lease-documents' and (storage.foldername(name))[1] = auth.uid()::text);
+
+-- ───────── explicit grants (this project does not auto-grant privileges on new tables) ─────────
+grant usage on schema public to anon, authenticated, service_role;
+grant select on public.ll_profiles to authenticated;
+grant update (full_name, company) on public.ll_profiles to authenticated;
+grant insert on public.ll_leads to anon, authenticated;
+grant select, insert, update, delete on public.ll_leases, public.ll_documents, public.ll_journal_entries, public.ll_chat_messages to authenticated;
+grant select, insert on public.ll_usage_events, public.ll_audit_log to authenticated;
+grant select on public.ll_payments to authenticated;
+grant all on public.ll_profiles, public.ll_leads, public.ll_leases, public.ll_documents, public.ll_journal_entries, public.ll_usage_events, public.ll_chat_messages, public.ll_audit_log, public.ll_payments to service_role;
