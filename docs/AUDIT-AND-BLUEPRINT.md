@@ -9,7 +9,7 @@ Trullion has **no public pricing** (demo-led). Pricing here is per your brief: $
 | Homepage (hero, outcome cards, logo grid, 4 split feature cards, dark mission panel, role accordion, quote carousel, resources, CTA, 5-col footer) | Built; customer logos/testimonials replaced by honest illustrative equivalents |
 | Mega-menu nav + mobile drawer | Built |
 | Platform, 12 product pages, 4 solution pages, Trusted AI | Built. Pages for modules without an app workflow carry a "Preview · in development" badge |
-| About, Careers, Partners, Security, Contact, Book a demo | Built (forms persist to Supabase) |
+| About, Careers, Partners, Security, Contact | Built (forms persist to Supabase) |
 | Resources (+10 articles), Customer stories (3 modelled scenarios), Glossary, Events, Newsroom, Product updates, Product tours, legal | Built |
 | Login / app | Built: dashboard, leases, extraction, journal, reports, assistant, notifications, billing, settings, admin |
 

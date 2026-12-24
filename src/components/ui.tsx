@@ -25,7 +25,7 @@ export function Section({ children, className = '', tone = 'white', id }: { chil
   );
 }
 
-export function Cta({ href = '/book-a-demo', children = 'Book a demo', variant = 'light' }: { href?: string; children?: React.ReactNode; variant?: 'light' | 'dark' | 'lime' | 'ghost-dark' | 'ghost' }) {
+export function Cta({ href = '/signup', children = 'Start free trial', variant = 'light' }: { href?: string; children?: React.ReactNode; variant?: 'light' | 'dark' | 'lime' | 'ghost-dark' | 'ghost' }) {
   return <Link href={href} className={`btn-${variant}`}>{children}</Link>;
 }
 

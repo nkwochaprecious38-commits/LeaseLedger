@@ -11,7 +11,7 @@ export function FooterCta({ title = 'It just works, so that you can too.' }: { t
           <div className="absolute inset-0 hero-noise opacity-60" />
           <div className="relative flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
             <h2 className="max-w-[640px] font-serif text-[34px] leading-[1.1] text-white sm:text-[44px]">{title}</h2>
-            <Link href="/book-a-demo" className="btn-light">Book a demo</Link>
+            <Link href="/signup" className="btn-light">Start free trial</Link>
           </div>
         </div>
       </div>

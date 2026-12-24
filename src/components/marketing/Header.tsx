@@ -60,7 +60,7 @@ export default function Header() {
         </nav>
         <div className="hidden items-center gap-2 lg:flex">
           <Link href="/login" className="btn-ghost-dark">Log in</Link>
-          <Link href="/book-a-demo" className="btn-light">Book a demo</Link>
+          <Link href="/signup" className="btn-light">Start free trial</Link>
         </div>
         <button className="lg:hidden" onClick={() => setOpen(!open)} aria-label="Toggle menu" aria-expanded={open}>
           {open ? <X /> : <Menu />}
@@ -89,7 +89,7 @@ export default function Header() {
           })}
           <div className="mt-6 grid grid-cols-2 gap-3">
             <Link href="/login" className="btn-ghost-dark" onClick={() => setOpen(false)}>Log in</Link>
-            <Link href="/book-a-demo" className="btn-light" onClick={() => setOpen(false)}>Book a demo</Link>
+            <Link href="/signup" className="btn-light" onClick={() => setOpen(false)}>Start free trial</Link>
           </div>
         </div>
       )}

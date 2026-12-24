@@ -42,7 +42,7 @@ export const PRODUCTS: Record<string, PageSpec> = {
 
   'lease-accounting': {
     path: '/products/lease-accounting', eyebrow: 'Lease accounting software', title: 'AI-powered lease accounting software',
-    lead: 'Classify leases, compute liabilities and ROU assets, post journal entries and produce disclosures under ASC 842, IFRS 16, GASB 87 and FRS 102.', mock: 'journal', cta: ['Start free trial', '/signup'], secondary: ['Book a demo', '/book-a-demo'],
+    lead: 'Classify leases, compute liabilities and ROU assets, post journal entries and produce disclosures under ASC 842, IFRS 16, GASB 87 and FRS 102.', mock: 'journal', cta: ['Start free trial', '/signup'], secondary: ['Contact us', '/contact'],
     blocks: [
       { k: 'statement', title: 'Effortless lease accounting compliance', body: 'Upload a lease and LeaseLedger drafts the abstract, applies the classification tests, builds the amortization schedule and proposes the entries. You review and approve.' },
       { k: 'features', title: 'What is lease accounting software?', intro: 'It centralizes every lease, calculates the accounting required by the standards and keeps the supporting evidence. Done well it replaces the spreadsheet, the abstract binder and the year-end scramble.', cols: 3, items: [
@@ -84,7 +84,7 @@ export const PRODUCTS: Record<string, PageSpec> = {
       { k: 'steps', title: 'How it works', items: [
         { title: 'Upload', body: 'Drop in PDFs or scanned leases, singly or in bulk.' }, { title: 'Extract', body: 'AI proposes values and cites the clause for each.' }, { title: 'Review', body: 'Confirm or correct, with differences highlighted.' }, { title: 'Create', body: 'Push the confirmed abstract into the lease register and schedule.' } ] },
       { k: 'stats', title: 'We help customers achieve meaningful results', note: STATS_NOTE, items: [{ stat: '< 5 min', label: 'typical time to a reviewable abstract' }, { stat: '40+', label: 'standard fields extracted' }, { stat: '1 click', label: 'from abstract to lease record' }] },
-      { k: 'dark', eyebrow: 'See it in action', title: 'Boost accuracy, save time, and minimize risk', body: 'Bring a lease you know well and compare the abstract to your own.', cta: ['Book a demo', '/book-a-demo'] },
+      { k: 'dark', eyebrow: 'See it in action', title: 'Boost accuracy, save time, and minimize risk', body: 'Bring a lease you know well and compare the abstract to your own.', cta: ['Contact us', '/contact'] },
       rel('data-extract', 'lease-accounting', 'document-matching', 'ledgi'),
     ],
   },

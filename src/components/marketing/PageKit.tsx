@@ -32,7 +32,7 @@ export function PageHero({ p }: { p: PageSpec }) {
           <h1 className="h-display max-w-[640px]">{p.title}</h1>
           <p className="mt-6 max-w-[540px] text-[18px] leading-[27px] text-sage-300">{p.lead}</p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link href={p.cta?.[1] ?? '/book-a-demo'} className="btn-light">{p.cta?.[0] ?? 'Book a demo'}</Link>
+            <Link href={p.cta?.[1] ?? '/signup'} className="btn-light">{p.cta?.[0] ?? 'Start free trial'}</Link>
             {p.secondary && <Link href={p.secondary[1]} className="btn-ghost-dark">{p.secondary[0]} →</Link>}
           </div>
         </div>

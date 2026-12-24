@@ -101,7 +101,7 @@ export default function Home() {
               <div>
                 <h2 className="font-serif text-[30px] leading-[1.15] sm:text-[38px]">Why Teams Choose LeaseLedger</h2>
                 <p className="mt-5 max-w-[460px] text-[17px] leading-[26px] text-sage-300">LeaseLedger is built by accountants and engineers who have lived the late nights, manual testing and endless spreadsheets. We help teams move faster, work smarter and focus on judgement, not busywork.</p>
-                <Link href="/book-a-demo" className="btn-lime mt-8">Book a demo</Link>
+                <Link href="/signup" className="btn-lime mt-8">Start free trial</Link>
               </div>
             </div>
             <TourPanel />

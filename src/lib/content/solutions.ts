@@ -23,7 +23,7 @@ export const SOLUTIONS: Record<string, PageSpec> = {
       { k: 'features', title: 'Where internal audit gets stuck', cols: 4, items: [{ title: 'Sampling gaps create risk', body: 'What you do not test cannot be assured.' }, { title: 'Fragmented evidence', body: 'Files live in email, shares and tools.' }, { title: 'Manual, repetitive fieldwork', body: 'Skilled people re-keying data.' }, { title: 'AI without guardrails', body: 'Opaque tools cannot be relied on.' }] },
       { k: 'features', title: 'Internal audit software use cases', cols: 3, tone: 'sage', items: [{ title: 'Journal entry testing', body: 'Run criteria across the full ledger and review exceptions.' }, { title: 'Lease and contract compliance', body: 'Verify balances against contract terms.' }, { title: 'Control testing', body: 'Collect evidence on a schedule and record conclusions.' }] },
       { k: 'features', title: 'Agents, automation and intelligence in one powerful platform', cols: 3, items: [{ title: 'Agents', body: 'Ledgi answers with citations.', href: '/products/ledgi-agent' }, { title: 'Workflow automation', body: 'Programs run as workflows.', href: '/products/workflows' }, { title: 'Knowledge', body: 'Standards and policies on tap.', href: '/products/knowledge-room' }] },
-      { k: 'dark', title: 'Audit smarter, together', body: 'Bring internal audit, finance and the external auditor onto the same evidence.', cta: ['Book a demo', '/book-a-demo'] },
+      { k: 'dark', title: 'Audit smarter, together', body: 'Bring internal audit, finance and the external auditor onto the same evidence.', cta: ['Contact us', '/contact'] },
     ],
   },
   'audit-teams': {
